@@ -1,8 +1,8 @@
-# t3_act5_react — Bitácora de Tareas
+# t3_act5_react  Bitácora de Tareas
 
-Mini aplicación de React creada como primer proyecto con **Vite + React**, siguiendo el video *"CURSO de REACT desde cero 2025 – Aprende React Desde Cero"*.
+Mini aplicación de React creada como primer proyecto con **Vite + React**
 
-## 🎯 ¿Qué hace la app?
+##  ¿Qué hace la app?
 
 Es una lista de tareas ("bitácora") en la que se puede:
 
@@ -14,7 +14,7 @@ Es una lista de tareas ("bitácora") en la que se puede:
 - Ver un contador de tareas totales, completadas y pendientes (**props calculadas**).
 - La lista completa se renderiza dinámicamente a partir de un arreglo con **`.map()`**.
 
-## 🧩 Componentes del proyecto
+## Componentes del proyecto
 
 | Componente      | Qué demuestra                                              |
 |------------------|-------------------------------------------------------------|
@@ -26,29 +26,21 @@ Es una lista de tareas ("bitácora") en la que se puede:
 | `TaskItem`       | Un elemento de la lista, recibe `task` y funciones por props.|
 | `App`            | Contiene el estado principal (`tasks`, `newTaskText`) y los eventos que lo modifican. |
 
-## 🛠️ Cómo correrlo localmente
+## Cómo correrlo localmente
 
 ```bash
 npm install
 npm run dev
 ```
 
-## 🚀 Cómo se desplegó en GitHub Pages
-
-```bash
-npm install gh-pages --save-dev   # ya está en package.json
-npm run deploy                    # hace build y publica la carpeta dist en la rama gh-pages
-```
-
-Luego, en GitHub: **Settings → Pages → Source → rama `gh-pages`**.
 
 ---
 
-## ❓ Preguntas de comprensión
+##  Preguntas 
 
 **a) ¿Qué diferencia hay entre props y state en React?**
 
-Las **props** son datos que un componente *recibe* desde su componente padre; son de solo lectura, el componente que las recibe no puede modificarlas directamente, solo mostrarlas o usarlas. El **state** (estado), en cambio, es información que un componente *maneja internamente* y que puede cambiar con el tiempo (por ejemplo, al hacer clic en un botón). Cuando el estado cambia con `setState`/`useState`, React vuelve a renderizar el componente. En resumen: las props vienen de "afuera" y no se editan; el state vive "adentro" del componente y sí se edita.
+Las **props** son datos que un componente recibe desde su componente padre; son de solo lectura, el componente que las recibe no puede modificarlas directamente, solo mostrarlas o usarlas. El **state** (estado), en cambio, es información que un componente *maneja internamente* y que puede cambiar con el tiempo (por ejemplo, al hacer clic en un botón). Cuando el estado cambia con `setState`/`useState`, React vuelve a renderizar el componente. En resumen: las props vienen de "afuera" y no se editan; el state vive "adentro" del componente y sí se edita.
 
 **b) ¿Por qué es importante usar una `key` al renderizar una lista de elementos?**
 
@@ -68,8 +60,8 @@ Aquí `visible` empieza en `false` (el tip está oculto). Al hacer clic en el bo
 
 **d) Enlace del repositorio de GitHub:**
 
-`https://github.com/TU-USUARIO/t3_act5_react`
+`https://github.com/ZurielRamirez/t3_act5_react`
 
 **e) Enlace del proyecto desplegado en GitHub Pages:**
 
-`https://TU-USUARIO.github.io/t3_act5_react/`
+`https://zurielramirez.github.io/t3_act5_react/`
